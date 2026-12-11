@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>DiemTB.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">edureg-java</a> &gt; <a href="index.source.html" class="el_package">edu.hcmue.edureg</a> &gt; <span class="el_source">DiemTB.java</span></div><h1>DiemTB.java</h1><pre class="source lang-java linenums">package edu.hcmue.edureg;
+
+/** Chương 8 – ví dụ kiểm thử dòng dữ liệu và kiểm thử vòng lặp. */
+<span class="nc" id="L4">public class DiemTB {</span>
+    public static double tinhDiemTB(double[] diem, int[] tinChi) {
+<span class="nc" id="L6">        double tong = 0;                                   // dòng 1</span>
+<span class="nc" id="L7">        int tongTC = 0;                                    // dòng 2</span>
+<span class="nc bnc" id="L8" title="All 2 branches missed.">        for (int i = 0; i &lt; diem.length; i++) {            // dòng 3</span>
+<span class="nc" id="L9">            tong += diem[i] * tinChi[i];                   // dòng 4</span>
+<span class="nc" id="L10">            tongTC += tinChi[i];                           // dòng 5</span>
+        }
+<span class="nc bnc" id="L12" title="All 2 branches missed.">        if (tongTC == 0) {                                 // dòng 6</span>
+<span class="nc" id="L13">            return 0;                                      // dòng 7</span>
+        }
+<span class="nc" id="L15">        return Math.round(tong / tongTC * 100) / 100.0;    // dòng 8</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.12.202403310830</span></div></body></html>

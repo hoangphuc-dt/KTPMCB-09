@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>HocLuc.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">edureg-java</a> &gt; <a href="index.source.html" class="el_package">edu.hcmue.edureg</a> &gt; <span class="el_source">HocLuc.java</span></div><h1>HocLuc.java</h1><pre class="source lang-java linenums">package edu.hcmue.edureg;
+
+/** Chương 8 – Bài 8.2: vẽ CFG, tính V(G), bao phủ nhánh, MC/DC cho quyết định đầu tiên. */
+public final class HocLuc {
+    private HocLuc() { }
+
+    public static String xepLoaiHocLuc(double diemTB4) {
+<span class="fc bfc" id="L8" title="All 4 branches covered.">        if (diemTB4 &lt; 0 || diemTB4 &gt; 4) return &quot;Không hợp lệ&quot;;</span>
+        String kq;
+<span class="fc bfc" id="L10" title="All 2 branches covered.">        if (diemTB4 &gt;= 3.6) kq = &quot;Xuất sắc&quot;;</span>
+<span class="fc bfc" id="L11" title="All 2 branches covered.">        else if (diemTB4 &gt;= 3.2) kq = &quot;Giỏi&quot;;</span>
+<span class="fc bfc" id="L12" title="All 2 branches covered.">        else if (diemTB4 &gt;= 2.5) kq = &quot;Khá&quot;;</span>
+<span class="fc bfc" id="L13" title="All 2 branches covered.">        else if (diemTB4 &gt;= 2.0) kq = &quot;Trung bình&quot;;</span>
+<span class="fc" id="L14">        else kq = &quot;Yếu&quot;;</span>
+<span class="fc" id="L15">        return kq;</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.12.202403310830</span></div></body></html>
