@@ -1,0 +1,12 @@
+D:\KTCNPM_09\KTPMCB-09\dotnet\EduReg.Core\bin\Debug\net9.0\EduReg.Core.deps.json
+D:\KTCNPM_09\KTPMCB-09\dotnet\EduReg.Core\bin\Debug\net9.0\EduReg.Core.dll
+D:\KTCNPM_09\KTPMCB-09\dotnet\EduReg.Core\bin\Debug\net9.0\EduReg.Core.pdb
+D:\KTCNPM_09\KTPMCB-09\dotnet\EduReg.Core\obj\Debug\net9.0\EduReg.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\KTCNPM_09\KTPMCB-09\dotnet\EduReg.Core\obj\Debug\net9.0\EduReg.Core.AssemblyInfoInputs.cache
+D:\KTCNPM_09\KTPMCB-09\dotnet\EduReg.Core\obj\Debug\net9.0\EduReg.Core.AssemblyInfo.cs
+D:\KTCNPM_09\KTPMCB-09\dotnet\EduReg.Core\obj\Debug\net9.0\EduReg.Core.csproj.CoreCompileInputs.cache
+D:\KTCNPM_09\KTPMCB-09\dotnet\EduReg.Core\obj\Debug\net9.0\EduReg.Core.sourcelink.json
+D:\KTCNPM_09\KTPMCB-09\dotnet\EduReg.Core\obj\Debug\net9.0\EduReg.Core.dll
+D:\KTCNPM_09\KTPMCB-09\dotnet\EduReg.Core\obj\Debug\net9.0\refint\EduReg.Core.dll
+D:\KTCNPM_09\KTPMCB-09\dotnet\EduReg.Core\obj\Debug\net9.0\EduReg.Core.pdb
+D:\KTCNPM_09\KTPMCB-09\dotnet\EduReg.Core\obj\Debug\net9.0\ref\EduReg.Core.dll
