@@ -12,7 +12,7 @@ class HocLucTest {
     @CsvSource({
         "0.0, Yếu",
         "1.99, Yếu",
-        "2.0, Khá",
+        "2.0, Trung bình",
         "2.49, Trung bình",
         "2.5, Khá",
         "3.19, Khá",
